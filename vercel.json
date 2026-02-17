@@ -1,0 +1,9 @@
+{
+    "rewrites": [
+        {
+            "source": "/(.*)",
+            "destination": "/apps/portal/$1"
+        }
+    ],
+    "framework": "vite"
+}
