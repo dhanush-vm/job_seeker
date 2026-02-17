@@ -1,9 +1,5 @@
 {
-    "rewrites": [
-        {
-            "source": "/(.*)",
-            "destination": "/apps/portal/$1"
-        }
-    ],
+    "buildCommand": "npx turbo run build --filter=portal",
+    "outputDirectory": "apps/portal/dist",
     "framework": "vite"
 }
